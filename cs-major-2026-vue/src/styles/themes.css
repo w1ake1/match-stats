@@ -1,0 +1,270 @@
+/* ============================================================
+   主题风格层 + 赛事概览图片比例修复
+   ------------------------------------------------------------
+   本文件在 main.css / wanmei.css 之后加载，只做「变量覆盖」与
+   「局部修正」，不改任何 DOM 结构与栅格，因而不影响既有布局。
+
+   两个正交维度：
+     data-theme   dark | light   明暗（原有能力，保持不变）
+     data-palette orange | default | violet | amber   配色风格（本文件新增）
+   orange 为默认配色（呼应开屏动画的 CS 官方橙）；
+   default 不写任何覆盖规则 —— 等价于改造前的原始视觉。
+   ============================================================ */
+
+/* ============================================================
+   1. 配色风格变量
+   ------------------------------------------------------------
+   选择器带两个属性，特异性高于 wanmei.css 的 :root[data-theme]，
+   且加载更靠后，因此能稳定覆盖。每组都覆盖全套语义变量，
+   并单独给出 --on-accent，保证彩色底上的文字对比度。
+   ============================================================ */
+
+/* ---------- 竞技橙（默认）· 深色 ----------
+   呼应开屏动画的 CS 官方橙 #f7a525：近黑暖调底 + 熔岩橙主色，
+   与开屏的灰白/黑/橙视觉一脉相承。 */
+:root[data-palette="orange"][data-theme="dark"] {
+  --bg:#171310; --bg2:#0e0b09; --panel:#211a14; --panel-solid:#2a2118; --panel-hover:#3a2c1d;
+  --border:rgba(255,178,74,.16); --border-strong:rgba(247,165,37,.55);
+  --text:#fff6e9; --muted:#cdb69a; --muted2:#9d8667; --track:rgba(255,178,74,.1);
+  --accent:#f7a525; --accent2:#ffc75e; --accent3:#ffdca3;
+  --win:#7fd45a; --win-soft:rgba(127,212,90,.13); --loss:#f0764f; --loss-soft:rgba(240,118,79,.13);
+  --gold:#ffcf6b; --sheen:rgba(255,255,255,.3); --rip:rgba(247,165,37,.5);
+  --glow1:rgba(247,165,37,.22); --glow2:rgba(255,190,70,.13);
+  --shadow:0 10px 26px -20px rgba(0,0,0,.85);
+  --on-accent:#2b1605; --on-accent-soft:rgba(43,22,5,.74);
+  --topbar-bg:rgba(23,19,16,.97); --topbar-line:rgba(255,178,74,.1);
+  --poster-veil:rgba(23,19,16,.85);
+}
+
+/* ---------- 竞技橙（默认）· 浅色 ---------- */
+:root[data-palette="orange"][data-theme="light"] {
+  --bg:#fff8ec; --bg2:#f7ecd8; --panel:#fff; --panel-solid:#fffaf1; --panel-hover:#fdeed2;
+  --border:rgba(140,84,16,.16); --border-strong:rgba(197,115,13,.5);
+  --text:#2b1e10; --muted:#6c5537; --muted2:#9a8262; --track:rgba(140,84,16,.08);
+  --accent:#c77a0a; --accent2:#a05f08; --accent3:#b8740e;
+  --win:#3f942c; --win-soft:rgba(63,148,44,.12); --loss:#c8461c; --loss-soft:rgba(200,70,28,.1);
+  --gold:#9a6208; --sheen:rgba(197,115,13,.2); --rip:rgba(197,115,13,.3);
+  --glow1:rgba(247,165,37,.12); --glow2:rgba(255,190,70,.1);
+  --shadow:0 10px 24px -20px rgba(43,30,16,.3);
+  --on-accent:#fff; --on-accent-soft:rgba(255,255,255,.82);
+  --topbar-bg:rgba(255,251,243,.97); --topbar-line:rgba(140,84,16,.12);
+  --poster-veil:rgba(26,19,10,.62);
+}
+
+/* ---------- 暗紫色 · 深色 ---------- */
+:root[data-palette="violet"][data-theme="dark"] {
+  --bg:#151021; --bg2:#0e0a1a; --panel:#1c1630; --panel-solid:#241c3b; --panel-hover:#2d2350;
+  --border:rgba(196,181,253,.14); --border-strong:rgba(167,139,250,.52);
+  --text:#f5f1ff; --muted:#b7abd6; --muted2:#8a7dac; --track:rgba(196,181,253,.1);
+  --accent:#9270e8; --accent2:#b9a3f7; --accent3:#d0c0ff;
+  --win:#79d96a; --win-soft:rgba(121,217,106,.13); --loss:#f0764f; --loss-soft:rgba(240,118,79,.13);
+  --gold:#d9b8ff; --sheen:rgba(255,255,255,.28); --rip:rgba(185,163,247,.45);
+  --glow1:rgba(124,92,214,.2); --glow2:rgba(167,139,250,.13);
+  --shadow:0 10px 26px -20px rgba(0,0,0,.85);
+  --on-accent:#0d0620; --on-accent-soft:rgba(13,6,32,.74);
+  --topbar-bg:rgba(21,16,33,.97); --topbar-line:rgba(196,181,253,.1);
+  --poster-veil:rgba(21,16,33,.84);
+}
+
+/* ---------- 暗紫色 · 浅色 ---------- */
+:root[data-palette="violet"][data-theme="light"] {
+  --bg:#f7f3ff; --bg2:#ece4fb; --panel:#fff; --panel-solid:#faf7ff; --panel-hover:#efe7ff;
+  --border:rgba(60,35,110,.14); --border-strong:rgba(107,70,193,.46);
+  --text:#241a3b; --muted:#5d5079; --muted2:#8a7caa; --track:rgba(60,35,110,.08);
+  --accent:#6b46c1; --accent2:#4c2a85; --accent3:#6d4bb0;
+  --win:#3f942c; --win-soft:rgba(63,148,44,.12); --loss:#c8461c; --loss-soft:rgba(200,70,28,.1);
+  --gold:#8a5a12; --sheen:rgba(107,70,193,.2); --rip:rgba(107,70,193,.3);
+  --glow1:rgba(107,70,193,.12); --glow2:rgba(139,105,220,.1);
+  --shadow:0 10px 24px -20px rgba(36,26,59,.3);
+  --on-accent:#fff; --on-accent-soft:rgba(255,255,255,.82);
+  --topbar-bg:rgba(255,255,255,.97); --topbar-line:rgba(60,35,110,.12);
+  --poster-veil:rgba(21,16,33,.62);
+}
+
+/* ---------- 黄橙色 · 深色 ---------- */
+:root[data-palette="amber"][data-theme="dark"] {
+  --bg:#1b140e; --bg2:#120d08; --panel:#231a12; --panel-solid:#2c2117; --panel-hover:#3b2c1c;
+  --border:rgba(255,200,130,.15); --border-strong:rgba(251,168,52,.5);
+  --text:#fff6e8; --muted:#cbb79c; --muted2:#9c886e; --track:rgba(255,200,130,.1);
+  --accent:#d98416; --accent2:#ffc85a; --accent3:#ffdca3;
+  --win:#8ac44f; --win-soft:rgba(138,196,79,.13); --loss:#f0764f; --loss-soft:rgba(240,118,79,.13);
+  --gold:#ffcf6b; --sheen:rgba(255,255,255,.3); --rip:rgba(255,200,90,.45);
+  --glow1:rgba(217,132,22,.2); --glow2:rgba(255,190,70,.12);
+  --shadow:0 10px 26px -20px rgba(0,0,0,.85);
+  --on-accent:#2b1605; --on-accent-soft:rgba(43,22,5,.74);
+  --topbar-bg:rgba(27,20,14,.97); --topbar-line:rgba(255,200,130,.1);
+  --poster-veil:rgba(27,20,14,.85);
+}
+
+/* ---------- 黄橙色 · 浅色 ---------- */
+:root[data-palette="amber"][data-theme="light"] {
+  --bg:#fff8ec; --bg2:#f7ecd8; --panel:#fff; --panel-solid:#fffaf1; --panel-hover:#fdefd5;
+  --border:rgba(120,72,16,.15); --border-strong:rgba(185,106,13,.48);
+  --text:#2b1e10; --muted:#6c5537; --muted2:#9a8262; --track:rgba(120,72,16,.08);
+  --accent:#a85c08; --accent2:#8a4a08; --accent3:#a05a10;
+  --win:#3f942c; --win-soft:rgba(63,148,44,.12); --loss:#c8461c; --loss-soft:rgba(200,70,28,.1);
+  --gold:#9a6208; --sheen:rgba(185,106,13,.2); --rip:rgba(185,106,13,.3);
+  --glow1:rgba(217,132,22,.12); --glow2:rgba(255,190,70,.1);
+  --shadow:0 10px 24px -20px rgba(43,30,16,.3);
+  --on-accent:#fff; --on-accent-soft:rgba(255,255,255,.82);
+  --topbar-bg:rgba(255,251,243,.97); --topbar-line:rgba(120,72,16,.12);
+  --poster-veil:rgba(27,20,14,.62);
+}
+
+/* 说明：这里刻意不添加全局 transition —— 会覆盖 .match / .card
+   等组件原有的 transform 过渡，破坏既有 hover 位移效果。
+   配色只改 CSS 变量，浏览器会在下一帧直接重绘，已足够「即时生效」。 */
+
+/* ============================================================
+   2. 赛事概览图片比例修复
+   ------------------------------------------------------------
+   原写法：width:100% + aspect-ratio:16/9 + object-fit:cover
+           再叠加 wanmei.css 的 max-height:360px。
+   三者冲突：视口越宽，aspect-ratio 算出的高度越超过上限，
+   元素盒被压成超宽扁盒，cover 把海报上下大幅裁掉，
+   表现为「全屏时缩放比例异常 / 变形 / 内容溢出」。
+
+   修法：高度交回 max-height 约束，图片改用 contain 完整落在盒内，
+   原始宽高比由图自身决定，不裁切、不拉伸、不溢出，容器高度稳定。
+   ============================================================ */
+.ov-poster {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+  background: var(--panel-solid);
+}
+/* contain 留下的两侧余白用同源模糊图填充，避免出现大片纯色空带。
+   伪元素绝对定位，不参与 flex 布局，不改变容器尺寸。 */
+.ov-poster::before {
+  content: "";
+  position: absolute; inset: -12%; z-index: 0;
+  background-image: var(--poster-bg, none);
+  background-size: cover; background-position: center;
+  filter: blur(30px) saturate(.75) brightness(.55);
+  opacity: .7;
+  pointer-events: none;
+}
+.ov-poster img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;          /* 撤销固定的 16/9 */
+  max-width: 100%;             /* 绝不横向溢出 */
+  max-height: 360px;           /* 保留原设计高度上限，布局不撑高 */
+  object-fit: contain;         /* 完整显示，不裁剪、不拉伸 */
+  object-position: center;
+}
+/* 两栏小图在窄屏折叠后按自身比例展示，同样不做裁切 */
+@media (max-width: 940px) {
+  .ov-poster img { max-height: 300px; }
+}
+@media (max-width: 680px) {
+  .ov-poster img { max-height: 230px; }
+}
+
+/* ============================================================
+   3. 全屏图片查看（灯箱）
+   ------------------------------------------------------------
+   用 Teleport 挂到 body，避开父级 transform / overflow 造成的
+   fixed 定位包含块问题。图片以 contain 适配视口：
+   max-width/max-height 同时约束 + width/height:auto，
+   因此保持原始宽高比、完整可见、不变形、不溢出。
+   ============================================================ */
+.lightbox {
+  position: fixed; inset: 0; z-index: 300;
+  display: flex; flex-direction: column;
+  background: rgba(8, 8, 11, .96);
+  backdrop-filter: blur(10px);
+  animation: lb-in .18s ease both;
+}
+@keyframes lb-in { from { opacity: 0 } to { opacity: 1 } }
+.lb-bar {
+  flex: none; display: flex; align-items: center; gap: 14px;
+  padding: 14px 20px; border-bottom: 1px solid rgba(255,255,255,.12);
+  color: #fff;
+}
+.lb-title { flex: 1; min-width: 0; font-size: 13px; font-weight: 700; color: rgba(255,255,255,.86);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lb-close { flex: none; width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.22);
+  border-radius: 4px; background: rgba(255,255,255,.06); color: #fff; font-size: 18px;
+  cursor: pointer; line-height: 1; }
+.lb-close:hover { background: rgba(255,255,255,.16); }
+.lb-stage {
+  flex: 1; min-height: 0; min-width: 0;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; padding: 16px 72px;
+}
+.lb-stage img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto; height: auto;
+  object-fit: contain;
+  box-shadow: 0 24px 80px rgba(0,0,0,.6);
+}
+.lb-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 64px; border: 1px solid rgba(255,255,255,.2);
+  border-radius: 4px; background: rgba(255,255,255,.07); color: #fff;
+  font-size: 30px; line-height: 1; cursor: pointer;
+}
+.lb-nav:hover { background: rgba(255,255,255,.18); }
+.lb-nav.prev { left: 14px; }
+.lb-nav.next { right: 14px; }
+.lb-foot {
+  flex: none; text-align: center; padding: 12px 20px 16px;
+  font-size: 11.5px; color: rgba(255,255,255,.55);
+  border-top: 1px solid rgba(255,255,255,.1);
+}
+/* 可点击的海报给一点提示，不改变布局 */
+.ov-poster[role="button"] { cursor: zoom-in; }
+.ov-poster[role="button"] img { transition: opacity .2s ease; }
+.ov-poster[role="button"]:hover img { opacity: .9; }
+@media (max-width: 680px) {
+  .lb-stage { padding: 12px 12px 64px; }
+  .lb-nav { top: auto; bottom: 8px; transform: none; width: 52px; height: 42px; font-size: 24px; }
+  .lb-nav.prev { left: calc(50% - 60px); }
+  .lb-nav.next { right: calc(50% - 60px); }
+}
+
+/* ============================================================
+   4. 顶栏配色风格切换入口
+   ============================================================ */
+.palette-wrap { position: relative; flex: none; }
+.palette-trigger { position: relative; }
+.palette-dot {
+  position: absolute; right: 3px; bottom: 3px;
+  width: 9px; height: 9px; border-radius: 50%;
+  border: 1.5px solid var(--bg); box-shadow: 0 0 0 1px rgba(255,255,255,.28);
+  pointer-events: none;
+}
+.palette-menu {
+  position: absolute; top: calc(100% + 10px); right: 0; z-index: 90;
+  width: 240px; padding: 8px;
+  background: var(--panel-solid);
+  border: 1px solid var(--border); border-radius: 6px;
+  box-shadow: 0 20px 52px -16px rgba(0,0,0,.62);
+}
+.pm-title { padding: 3px 8px 8px; font-size: 11px; font-weight: 800;
+  letter-spacing: .6px; color: var(--muted2); }
+.pm-item {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 8px; border: 0; border-radius: 4px;
+  background: transparent; text-align: left; cursor: pointer;
+}
+.pm-item:hover { background: var(--panel-hover); }
+.pm-item.on { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.pm-swatch { flex: none; width: 30px; height: 30px; border-radius: 4px;
+  border: 1px solid var(--border); }
+.pm-txt { flex: 1; min-width: 0; }
+.pm-txt b { display: block; font-size: 13px; font-weight: 800; color: var(--text); }
+.pm-txt small { display: block; margin-top: 2px; font-size: 11px; color: var(--muted2); }
+.pm-check { flex: none; width: 16px; height: 16px; opacity: 0;
+  stroke: var(--accent2); fill: none; stroke-width: 2.8;
+  stroke-linecap: round; stroke-linejoin: round; }
+.pm-item.on .pm-check { opacity: 1; }

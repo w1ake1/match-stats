@@ -1,0 +1,3055 @@
+{
+ "EVENT": {
+  "name": "IEM 科隆 Major 2026",
+  "en": "IEM COLOGNE MAJOR 2026 · COUNTER-STRIKE 2",
+  "tier": "S 级",
+  "location": "德国 科隆 · LANXESS 竞技场",
+  "date": "2026.06.02 – 06.21",
+  "prize": "$1,250,000（冠军 $500,000）",
+  "format": "32 队 · 三阶段瑞士轮 + 8 强单败（BO3 / 决赛 BO5）",
+  "champion": "FALCONS · 队史首座 Major",
+  "peak": "275 万+ 同时在线"
+ },
+ "STATS": [
+  [
+   "1.002 亿",
+   "小时观看时长（CS 历史第一）"
+  ],
+  [
+   "2,751,121",
+   "决赛峰值观众（CS 历史第一）"
+  ],
+  [
+   "67,000",
+   "现场观众 · 来自 75+ 国家"
+  ],
+  [
+   "32 支",
+   "参赛队伍 · 9 个比赛日"
+  ]
+ ],
+ "MAP_POOL": [
+  "Ancient",
+  "Anubis",
+  "Dust2",
+  "Inferno",
+  "Mirage",
+  "Nuke",
+  "Overpass"
+ ],
+ "TEAMS": [
+  {
+   "id": "falcons",
+   "name": "FALCONS",
+   "cn": "猎鹰",
+   "region": "欧洲赛区",
+   "place": "冠军",
+   "color": "#f0b429",
+   "tag": "队史首座 Major · 教练 zonic",
+   "seed": "Stage 3 · 3-1",
+   "path": "八强 2-1 Vitality → 半决赛 2-1 Spirit → 决赛 3-0 FURIA"
+  },
+  {
+   "id": "furia",
+   "name": "FURIA",
+   "cn": "黑豹",
+   "region": "美洲赛区（巴西）",
+   "place": "亚军",
+   "color": "#22d3a5",
+   "tag": "队史首进 Major 决赛",
+   "seed": "Stage 3 · 3-0",
+   "path": "八强 2-1 9z → 半决赛 2-0 Aurora → 决赛 0-3 Falcons"
+  },
+  {
+   "id": "spirit",
+   "name": "SPIRIT",
+   "cn": "绿龙",
+   "region": "独联体赛区",
+   "place": "四强",
+   "color": "#8b5cf6",
+   "tag": "IEM 科隆 2025 卫冕冠军 · 教练 hally",
+   "seed": "Stage 3 · 3-0",
+   "path": "八强 2-1 G2（四加时决胜） → 半决赛 1-2 Falcons"
+  },
+  {
+   "id": "aurora",
+   "name": "AURORA",
+   "cn": "奥若拉",
+   "region": "欧洲赛区 · 全土耳其阵容",
+   "place": "四强",
+   "color": "#ff4d6d",
+   "tag": "队史首次 Major 淘汰赛",
+   "seed": "Stage 3 · 3-1",
+   "path": "八强 2-0 BetBoom → 半决赛 0-2 FURIA"
+  }
+ ],
+ "EXTRA_TEAMS": [
+  {
+   "id": "vitality",
+   "name": "VITALITY",
+   "cn": "活力",
+   "region": "欧洲赛区",
+   "place": "八强",
+   "color": "#f5c518"
+  },
+  {
+   "id": "g2",
+   "name": "G2",
+   "cn": "G2 Esports",
+   "region": "欧洲赛区",
+   "place": "八强",
+   "color": "#e0455e"
+  },
+  {
+   "id": "betboom",
+   "name": "BETBOOM",
+   "cn": "BetBoom",
+   "region": "独联体赛区",
+   "place": "八强",
+   "color": "#4ea8de"
+  },
+  {
+   "id": "9z",
+   "name": "9Z",
+   "cn": "9z Team",
+   "region": "南美赛区",
+   "place": "八强",
+   "color": "#9ae6b4"
+  }
+ ],
+ "ROSTER": {
+  "falcons": [
+   [
+    "karrigan",
+    "IGL 指挥",
+    "DK"
+   ],
+   [
+    "m0NESY",
+    "AWP 狙击手",
+    "RU",
+    "赛事 MVP"
+   ],
+   [
+    "NiKo",
+    "步枪手",
+    "BA",
+    "决赛 MVP"
+   ],
+   [
+    "kyousuke",
+    "突破手",
+    "RU",
+    "EVP"
+   ],
+   [
+    "TeSeS",
+    "辅助",
+    "DK"
+   ]
+  ],
+  "furia": [
+   [
+    "FalleN",
+    "AWP / IGL",
+    "BR",
+    "科隆 2016 冠军"
+   ],
+   [
+    "KSCERATO",
+    "自由人",
+    "BR"
+   ],
+   [
+    "yuurih",
+    "突破手",
+    "BR"
+   ],
+   [
+    "molodoy",
+    "AWP 狙击手",
+    "KZ"
+   ],
+   [
+    "YEKINDAR",
+    "突破手",
+    "LV"
+   ]
+  ],
+  "spirit": [
+   [
+    "magixx",
+    "IGL 指挥",
+    "RU"
+   ],
+   [
+    "donk",
+    "突破手",
+    "RU"
+   ],
+   [
+    "sh1ro",
+    "AWP 狙击手",
+    "RU"
+   ],
+   [
+    "zont1x",
+    "步枪手",
+    "UA"
+   ],
+   [
+    "tN1R",
+    "步枪手",
+    "BY"
+   ]
+  ],
+  "aurora": [
+   [
+    "MAJ3R",
+    "IGL 指挥",
+    "TR"
+   ],
+   [
+    "woxic",
+    "AWP 狙击手",
+    "TR"
+   ],
+   [
+    "XANTARES",
+    "突破手",
+    "TR"
+   ],
+   [
+    "Wicadia",
+    "步枪手",
+    "TR"
+   ],
+   [
+    "soulfly",
+    "辅助",
+    "TR"
+   ]
+  ]
+ },
+ "METRIC_KEYS": [
+  [
+   "impact",
+   "战局影响力"
+  ],
+  [
+   "damage",
+   "场伤"
+  ],
+  [
+   "entry",
+   "突破"
+  ],
+  [
+   "sniper",
+   "狙击"
+  ],
+  [
+   "utility",
+   "道具"
+  ],
+  [
+   "clutch",
+   "残局"
+  ]
+ ],
+ "MATCHES": [
+  {
+   "id": "sf1",
+   "round": "半决赛 1",
+   "date": "2026.06.20",
+   "bo": "BO3",
+   "a": "furia",
+   "b": "aurora",
+   "score": [
+    2,
+    0
+   ],
+   "tag": "系列赛 MVP",
+   "head": "yuurih 1.62 Rating · 34-19 · 90.7 ADR｜FURIA 晋级决赛",
+   "facts": "FURIA 直落两图：Dust2 13-9（半场 7-5）、Nuke 13-4（半场 8-4）；KSCERATO 首图 ACE、末图四杀收尾，Aurora 队史最佳 Major 战绩止步四强",
+   "veto": [
+    [
+     "aurora",
+     "ban",
+     "Overpass"
+    ],
+    [
+     "furia",
+     "ban",
+     "Anubis"
+    ],
+    [
+     "aurora",
+     "pick",
+     "Dust2"
+    ],
+    [
+     "furia",
+     "pick",
+     "Nuke"
+    ],
+    [
+     "furia",
+     "ban",
+     "Ancient"
+    ],
+    [
+     "aurora",
+     "ban",
+     "Mirage"
+    ],
+    [
+     null,
+     "decider",
+     "Inferno"
+    ]
+   ],
+   "maps": [
+    [
+     "Dust2",
+     "furia",
+     13,
+     9,
+     [
+      7,
+      5
+     ]
+    ],
+    [
+     "Nuke",
+     "furia",
+     13,
+     4,
+     [
+      8,
+      4
+     ]
+    ]
+   ],
+   "duels": [
+    {
+     "tag": "狙击对位",
+     "map": "Nuke",
+     "a": "FalleN",
+     "b": "woxic"
+    },
+    {
+     "tag": "突破手对位",
+     "map": "Dust2",
+     "a": "yuurih",
+     "b": "XANTARES"
+    },
+    {
+     "tag": "自由人对位",
+     "map": "Nuke",
+     "a": "KSCERATO",
+     "b": "Wicadia"
+    }
+   ]
+  },
+  {
+   "id": "sf2",
+   "round": "半决赛 2",
+   "date": "2026.06.20",
+   "bo": "BO3",
+   "a": "spirit",
+   "b": "falcons",
+   "score": [
+    1,
+    2
+   ],
+   "tag": "系列赛 MVP",
+   "head": "NiKo 1.26 Rating · 59-52 · 80.3 ADR｜FALCONS 晋级决赛",
+   "facts": "三图两进加时：Anubis 16-14（半场 6-6）、Mirage 13-8（Spirit 半场 6-6 后连拿 7 回合逆转）、Dust2 16-12；m0NESY 系列赛 68 杀领跑，卫冕冠军 Spirit 止步四强",
+   "veto": [
+    [
+     "falcons",
+     "ban",
+     "Overpass"
+    ],
+    [
+     "spirit",
+     "ban",
+     "Inferno"
+    ],
+    [
+     "falcons",
+     "pick",
+     "Anubis"
+    ],
+    [
+     "spirit",
+     "pick",
+     "Mirage"
+    ],
+    [
+     "spirit",
+     "ban",
+     "Ancient"
+    ],
+    [
+     "falcons",
+     "ban",
+     "Nuke"
+    ],
+    [
+     null,
+     "decider",
+     "Dust2"
+    ]
+   ],
+   "maps": [
+    [
+     "Anubis",
+     "falcons",
+     16,
+     14,
+     [
+      6,
+      6
+     ]
+    ],
+    [
+     "Mirage",
+     "spirit",
+     13,
+     8,
+     [
+      6,
+      6
+     ]
+    ],
+    [
+     "Dust2",
+     "falcons",
+     16,
+     12,
+     [
+      7,
+      5
+     ]
+    ]
+   ],
+   "duels": [
+    {
+     "tag": "狙击对位",
+     "map": "Anubis",
+     "a": "sh1ro",
+     "b": "m0NESY"
+    },
+    {
+     "tag": "突破手对位",
+     "map": "Dust2",
+     "a": "donk",
+     "b": "kyousuke"
+    },
+    {
+     "tag": "核心对位",
+     "map": "Mirage",
+     "a": "magixx",
+     "b": "NiKo"
+    }
+   ]
+  },
+  {
+   "id": "gf",
+   "round": "总决赛",
+   "date": "2026.06.21",
+   "bo": "BO5",
+   "a": "falcons",
+   "b": "furia",
+   "score": [
+    3,
+    0
+   ],
+   "tag": "决赛 MVP",
+   "head": "NiKo · 1.43 Rating · 52-32",
+   "facts": "Falcons 3-0 FURIA，三图均为 13-8（半场 8-4 / 5-7 / 8-4，决赛史上罕见），队史首座 Major；决赛系列赛 MVP 为 NiKo，赛事 MVP 为 m0NESY（1.25）",
+   "veto": [
+    [
+     "furia",
+     "ban",
+     "Ancient"
+    ],
+    [
+     "falcons",
+     "ban",
+     "Overpass"
+    ],
+    [
+     "furia",
+     "pick",
+     "Mirage"
+    ],
+    [
+     "falcons",
+     "pick",
+     "Anubis"
+    ],
+    [
+     "furia",
+     "pick",
+     "Inferno"
+    ],
+    [
+     "falcons",
+     "pick",
+     "Dust2"
+    ],
+    [
+     null,
+     "decider",
+     "Nuke"
+    ]
+   ],
+   "maps": [
+    [
+     "Mirage",
+     "falcons",
+     13,
+     8,
+     [
+      8,
+      4
+     ]
+    ],
+    [
+     "Anubis",
+     "falcons",
+     13,
+     8,
+     [
+      5,
+      7
+     ]
+    ],
+    [
+     "Inferno",
+     "falcons",
+     13,
+     8,
+     [
+      8,
+      4
+     ]
+    ]
+   ],
+   "duels": [
+    {
+     "tag": "狙击对位",
+     "map": "Mirage",
+     "a": "m0NESY",
+     "b": "FalleN"
+    },
+    {
+     "tag": "突破手对位",
+     "map": "Anubis",
+     "a": "kyousuke",
+     "b": "yuurih"
+    },
+    {
+     "tag": "核心对位",
+     "map": "Inferno",
+     "a": "NiKo",
+     "b": "KSCERATO"
+    }
+   ]
+  }
+ ],
+ "QUARTERS": [
+  {
+   "id": "qf1",
+   "round": "四分之一决赛 1",
+   "date": "2026.06.18",
+   "bo": "BO3",
+   "a": "aurora",
+   "b": "betboom",
+   "score": [
+    2,
+    0
+   ],
+   "tag": "晋级",
+   "head": "AURORA → 半决赛",
+   "facts": "土耳其阵容直落两图：Nuke 13-6、Anubis 13-9，终结 BetBoom 从第一阶段一路打进八强的黑马之旅",
+   "maps": [
+    [
+     "Nuke",
+     "aurora",
+     13,
+     6
+    ],
+    [
+     "Anubis",
+     "aurora",
+     13,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "qf2",
+   "round": "四分之一决赛 2",
+   "date": "2026.06.18",
+   "bo": "BO3",
+   "a": "furia",
+   "b": "9z",
+   "score": [
+    2,
+    1
+   ],
+   "tag": "晋级",
+   "head": "FURIA → 半决赛",
+   "facts": "南美内战：9z 先取 Dust2 13-8，FURIA 随后 Mirage 13-9、Overpass 13-6 连扳两图",
+   "maps": [
+    [
+     "Dust2",
+     "9z",
+     13,
+     8
+    ],
+    [
+     "Mirage",
+     "furia",
+     13,
+     9
+    ],
+    [
+     "Overpass",
+     "furia",
+     13,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "qf3",
+   "round": "四分之一决赛 3",
+   "date": "2026.06.19",
+   "bo": "BO3",
+   "a": "spirit",
+   "b": "g2",
+   "score": [
+    2,
+    1
+   ],
+   "tag": "晋级",
+   "head": "SPIRIT → 半决赛",
+   "facts": "本世纪最惨烈系列赛之一：决胜图 Mirage 打满四加时、共 47 回合，Spirit 25-22 险胜，magixx 加时 1v4 定乾坤",
+   "maps": [
+    [
+     "Overpass",
+     "g2",
+     13,
+     9
+    ],
+    [
+     "Dust2",
+     "spirit",
+     16,
+     14
+    ],
+    [
+     "Mirage",
+     "spirit",
+     25,
+     22
+    ]
+   ]
+  },
+  {
+   "id": "qf4",
+   "round": "四分之一决赛 4",
+   "date": "2026.06.19",
+   "bo": "BO3",
+   "a": "falcons",
+   "b": "vitality",
+   "score": [
+    2,
+    1
+   ],
+   "tag": "晋级",
+   "head": "FALCONS → 半决赛",
+   "facts": "三图均为 13-11：Anubis 先下一城、Inferno 被追平、决胜 Dust2 再度 13-11，m0NESY 系列赛 63 杀",
+   "maps": [
+    [
+     "Anubis",
+     "falcons",
+     13,
+     11
+    ],
+    [
+     "Inferno",
+     "vitality",
+     13,
+     11
+    ],
+    [
+     "Dust2",
+     "falcons",
+     13,
+     11
+    ]
+   ]
+  }
+ ],
+ "MAP_STATS": {
+  "sf1": {
+   "Dust2": {
+    "rounds": 22,
+    "furia": [
+     [
+      "yuurih",
+      16,
+      8,
+      103,
+      88.2,
+      1.99
+     ],
+     [
+      "YEKINDAR",
+      16,
+      13,
+      104.2,
+      76.5,
+      1.68
+     ],
+     [
+      "molodoy",
+      16,
+      7,
+      89.4,
+      88.2,
+      1.38
+     ],
+     [
+      "KSCERATO",
+      12,
+      8,
+      64.3,
+      76.5,
+      1.38
+     ],
+     [
+      "FalleN",
+      8,
+      9,
+      70.2,
+      88.2,
+      1.04
+     ]
+    ],
+    "aurora": [
+     [
+      "Wicadia",
+      10,
+      13,
+      75.6,
+      76.5,
+      0.86
+     ],
+     [
+      "woxic",
+      10,
+      12,
+      63.7,
+      64.7,
+      0.8
+     ],
+     [
+      "soulfly",
+      8,
+      16,
+      60.9,
+      52.9,
+      0.62
+     ],
+     [
+      "MAJ3R",
+      8,
+      13,
+      40.9,
+      52.9,
+      0.53
+     ],
+     [
+      "XANTARES",
+      7,
+      14,
+      69.9,
+      64.7,
+      0.53
+     ]
+    ]
+   },
+   "Nuke": {
+    "rounds": 17,
+    "furia": [
+     [
+      "KSCERATO",
+      17,
+      12,
+      72.2,
+      77.3,
+      1.39
+     ],
+     [
+      "yuurih",
+      18,
+      11,
+      81.2,
+      81.8,
+      1.35
+     ],
+     [
+      "molodoy",
+      15,
+      11,
+      85.1,
+      77.3,
+      1.14
+     ],
+     [
+      "YEKINDAR",
+      16,
+      15,
+      62.6,
+      59.1,
+      1.06
+     ],
+     [
+      "FalleN",
+      6,
+      16,
+      51.8,
+      68.2,
+      0.74
+     ]
+    ],
+    "aurora": [
+     [
+      "MAJ3R",
+      12,
+      12,
+      69.3,
+      81.8,
+      1.1
+     ],
+     [
+      "Wicadia",
+      16,
+      15,
+      71.3,
+      72.7,
+      0.97
+     ],
+     [
+      "XANTARES",
+      12,
+      16,
+      67.8,
+      77.3,
+      0.88
+     ],
+     [
+      "soulfly",
+      14,
+      16,
+      57.7,
+      72.7,
+      0.85
+     ],
+     [
+      "woxic",
+      11,
+      14,
+      61.4,
+      54.5,
+      0.82
+     ]
+    ]
+   }
+  },
+  "sf2": {
+   "Anubis": {
+    "rounds": 30,
+    "spirit": [
+     [
+      "sh1ro",
+      27,
+      17,
+      88.8,
+      76.7,
+      1.4
+     ],
+     [
+      "donk",
+      20,
+      22,
+      70.1,
+      70,
+      1.06
+     ],
+     [
+      "tN1R",
+      19,
+      23,
+      74.1,
+      70,
+      0.95
+     ],
+     [
+      "magixx",
+      14,
+      21,
+      49.2,
+      73.3,
+      0.8
+     ],
+     [
+      "zont1x",
+      14,
+      24,
+      57.3,
+      70,
+      0.75
+     ]
+    ],
+    "falcons": [
+     [
+      "kyousuke",
+      24,
+      17,
+      73,
+      86.7,
+      1.41
+     ],
+     [
+      "NiKo",
+      22,
+      19,
+      88.4,
+      90,
+      1.32
+     ],
+     [
+      "TeSeS",
+      25,
+      18,
+      80.9,
+      80,
+      1.28
+     ],
+     [
+      "m0NESY",
+      26,
+      18,
+      90.6,
+      73.3,
+      1.21
+     ],
+     [
+      "karrigan",
+      10,
+      22,
+      47,
+      80,
+      0.6
+     ]
+    ]
+   },
+   "Mirage": {
+    "rounds": 21,
+    "spirit": [
+     [
+      "tN1R",
+      17,
+      13,
+      89.4,
+      76.2,
+      1.7
+     ],
+     [
+      "magixx",
+      19,
+      14,
+      95.3,
+      81,
+      1.41
+     ],
+     [
+      "sh1ro",
+      19,
+      13,
+      81,
+      76.2,
+      1.28
+     ],
+     [
+      "donk",
+      14,
+      17,
+      71.4,
+      76.2,
+      1.04
+     ],
+     [
+      "zont1x",
+      10,
+      11,
+      47.3,
+      71.4,
+      0.82
+     ]
+    ],
+    "falcons": [
+     [
+      "NiKo",
+      18,
+      14,
+      86.4,
+      66.7,
+      1.39
+     ],
+     [
+      "karrigan",
+      13,
+      16,
+      76.6,
+      71.4,
+      0.99
+     ],
+     [
+      "m0NESY",
+      17,
+      16,
+      73.4,
+      81,
+      0.94
+     ],
+     [
+      "TeSeS",
+      10,
+      15,
+      47.8,
+      76.2,
+      0.8
+     ],
+     [
+      "kyousuke",
+      10,
+      18,
+      65.3,
+      66.7,
+      0.69
+     ]
+    ]
+   },
+   "Dust2": {
+    "rounds": 28,
+    "spirit": [
+     [
+      "magixx",
+      19,
+      18,
+      82.2,
+      71.4,
+      1.12
+     ],
+     [
+      "sh1ro",
+      23,
+      19,
+      88.9,
+      75,
+      1.11
+     ],
+     [
+      "tN1R",
+      21,
+      20,
+      72.8,
+      78.6,
+      1.08
+     ],
+     [
+      "donk",
+      21,
+      22,
+      74,
+      64.3,
+      0.89
+     ],
+     [
+      "zont1x",
+      13,
+      19,
+      61.7,
+      67.9,
+      0.75
+     ]
+    ],
+    "falcons": [
+     [
+      "kyousuke",
+      26,
+      22,
+      103.2,
+      71.4,
+      1.44
+     ],
+     [
+      "m0NESY",
+      25,
+      17,
+      86.9,
+      75,
+      1.33
+     ],
+     [
+      "NiKo",
+      19,
+      19,
+      67.1,
+      67.9,
+      1.16
+     ],
+     [
+      "TeSeS",
+      17,
+      17,
+      61.7,
+      53.6,
+      0.92
+     ],
+     [
+      "karrigan",
+      11,
+      22,
+      57.2,
+      75,
+      0.73
+     ]
+    ]
+   }
+  },
+  "gf": {
+   "Mirage": {
+    "rounds": 21,
+    "furia": [
+     [
+      "molodoy",
+      18,
+      15,
+      73.9,
+      76.2,
+      1.43
+     ],
+     [
+      "KSCERATO",
+      14,
+      14,
+      74.9,
+      76.2,
+      0.97
+     ],
+     [
+      "YEKINDAR",
+      12,
+      16,
+      67.2,
+      71.4,
+      0.97
+     ],
+     [
+      "FalleN",
+      9,
+      14,
+      62.2,
+      76.2,
+      0.83
+     ],
+     [
+      "yuurih",
+      9,
+      13,
+      48.9,
+      47.6,
+      0.75
+     ]
+    ],
+    "falcons": [
+     [
+      "m0NESY",
+      19,
+      13,
+      97.4,
+      71.4,
+      1.49
+     ],
+     [
+      "kyousuke",
+      18,
+      12,
+      77.4,
+      71.4,
+      1.17
+     ],
+     [
+      "NiKo",
+      15,
+      10,
+      83.1,
+      66.7,
+      1.24
+     ],
+     [
+      "TeSeS",
+      11,
+      13,
+      59.4,
+      66.7,
+      1
+     ],
+     [
+      "karrigan",
+      9,
+      14,
+      57.1,
+      57.1,
+      0.65
+     ]
+    ]
+   },
+   "Anubis": {
+    "rounds": 21,
+    "furia": [
+     [
+      "FalleN",
+      18,
+      15,
+      83.7,
+      71.4,
+      1.17
+     ],
+     [
+      "YEKINDAR",
+      16,
+      17,
+      86.1,
+      71.4,
+      1.03
+     ],
+     [
+      "molodoy",
+      12,
+      14,
+      56.5,
+      76.2,
+      1
+     ],
+     [
+      "KSCERATO",
+      10,
+      13,
+      48,
+      66.7,
+      0.81
+     ],
+     [
+      "yuurih",
+      10,
+      15,
+      68.4,
+      71.4,
+      0.74
+     ]
+    ],
+    "falcons": [
+     [
+      "m0NESY",
+      22,
+      10,
+      97.3,
+      85.7,
+      2.13
+     ],
+     [
+      "kyousuke",
+      19,
+      15,
+      110.4,
+      81,
+      1.66
+     ],
+     [
+      "NiKo",
+      18,
+      11,
+      80.2,
+      81,
+      1.36
+     ],
+     [
+      "TeSeS",
+      7,
+      14,
+      42.4,
+      76.2,
+      0.67
+     ],
+     [
+      "karrigan",
+      6,
+      16,
+      37,
+      71.4,
+      0.47
+     ]
+    ]
+   },
+   "Inferno": {
+    "rounds": 21,
+    "furia": [
+     [
+      "molodoy",
+      21,
+      12,
+      90,
+      85.7,
+      1.38
+     ],
+     [
+      "yuurih",
+      14,
+      9,
+      66.3,
+      90.5,
+      1.08
+     ],
+     [
+      "KSCERATO",
+      14,
+      15,
+      75.5,
+      71.4,
+      1.01
+     ],
+     [
+      "FalleN",
+      10,
+      15,
+      55.9,
+      66.7,
+      0.72
+     ],
+     [
+      "YEKINDAR",
+      7,
+      18,
+      65,
+      61.9,
+      0.67
+     ]
+    ],
+    "falcons": [
+     [
+      "NiKo",
+      19,
+      11,
+      93.3,
+      90.5,
+      1.73
+     ],
+     [
+      "karrigan",
+      14,
+      15,
+      83,
+      76.2,
+      1.24
+     ],
+     [
+      "kyousuke",
+      18,
+      16,
+      91.3,
+      76.2,
+      1.21
+     ],
+     [
+      "TeSeS",
+      10,
+      13,
+      52.6,
+      66.7,
+      0.81
+     ],
+     [
+      "m0NESY",
+      5,
+      12,
+      25.8,
+      61.9,
+      0.56
+     ]
+    ]
+   }
+  }
+ },
+ "SERIES_STATS": {
+  "sf1": {
+   "furia": [
+    [
+     "yuurih",
+     34,
+     19,
+     90.7,
+     84.6,
+     1.62
+    ],
+    [
+     "KSCERATO",
+     29,
+     20,
+     68.7,
+     76.9,
+     1.38
+    ],
+    [
+     "YEKINDAR",
+     32,
+     28,
+     80.7,
+     66.7,
+     1.3
+    ],
+    [
+     "molodoy",
+     31,
+     18,
+     87,
+     82.1,
+     1.23
+    ],
+    [
+     "FalleN",
+     14,
+     25,
+     59.8,
+     76.9,
+     0.86
+    ]
+   ],
+   "aurora": [
+    [
+     "Wicadia",
+     26,
+     28,
+     73.2,
+     74.4,
+     0.92
+    ],
+    [
+     "MAJ3R",
+     20,
+     25,
+     56.9,
+     69.2,
+     0.83
+    ],
+    [
+     "woxic",
+     21,
+     26,
+     62.4,
+     59,
+     0.82
+    ],
+    [
+     "soulfly",
+     22,
+     32,
+     59.1,
+     64.1,
+     0.73
+    ],
+    [
+     "XANTARES",
+     19,
+     30,
+     68.7,
+     71.8,
+     0.72
+    ]
+   ]
+  },
+  "sf2": {
+   "spirit": [
+    [
+     "sh1ro",
+     69,
+     49,
+     86.8,
+     75.9,
+     1.24
+    ],
+    [
+     "tN1R",
+     57,
+     56,
+     77.7,
+     74.7,
+     1.16
+    ],
+    [
+     "magixx",
+     52,
+     53,
+     73.1,
+     74.7,
+     1.05
+    ],
+    [
+     "donk",
+     55,
+     61,
+     71.8,
+     69.6,
+     0.97
+    ],
+    [
+     "zont1x",
+     37,
+     54,
+     56.2,
+     69.6,
+     0.76
+    ]
+   ],
+   "falcons": [
+    [
+     "NiKo",
+     59,
+     52,
+     80.3,
+     75.9,
+     1.26
+    ],
+    [
+     "kyousuke",
+     60,
+     57,
+     81.7,
+     75.9,
+     1.18
+    ],
+    [
+     "m0NESY",
+     68,
+     51,
+     84.7,
+     75.9,
+     1.16
+    ],
+    [
+     "TeSeS",
+     52,
+     50,
+     65.3,
+     69.6,
+     1.01
+    ],
+    [
+     "karrigan",
+     34,
+     60,
+     58.5,
+     75.9,
+     0.73
+    ]
+   ]
+  },
+  "gf": {
+   "falcons": [
+    [
+     "NiKo",
+     52,
+     32,
+     85.5,
+     79.4,
+     1.43
+    ],
+    [
+     "kyousuke",
+     55,
+     43,
+     93,
+     76.2,
+     1.34
+    ],
+    [
+     "m0NESY",
+     46,
+     35,
+     73.5,
+     73,
+     1.31
+    ],
+    [
+     "TeSeS",
+     28,
+     40,
+     51.5,
+     69.8,
+     0.81
+    ],
+    [
+     "karrigan",
+     29,
+     45,
+     59.1,
+     68.3,
+     0.75
+    ]
+   ],
+   "furia": [
+    [
+     "molodoy",
+     51,
+     41,
+     73.5,
+     79.4,
+     1.26
+    ],
+    [
+     "KSCERATO",
+     38,
+     42,
+     66.1,
+     71.4,
+     0.9
+    ],
+    [
+     "YEKINDAR",
+     35,
+     51,
+     72.8,
+     68.3,
+     0.89
+    ],
+    [
+     "FalleN",
+     37,
+     44,
+     67.3,
+     71.4,
+     0.89
+    ],
+    [
+     "yuurih",
+     33,
+     37,
+     61.2,
+     69.8,
+     0.85
+    ]
+   ]
+  }
+ },
+ "SERIES_ROUNDS": {
+  "sf1": 39,
+  "sf2": 79,
+  "gf": 63
+ },
+ "PLAYERS": [
+  {
+   "nick": "karrigan",
+   "role": "IGL 指挥",
+   "country": "DK",
+   "team": {
+    "id": "falcons",
+    "name": "FALCONS",
+    "cn": "猎鹰",
+    "region": "欧洲赛区",
+    "place": "冠军",
+    "color": "#f0b429",
+    "tag": "队史首座 Major · 教练 zonic",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-1 Vitality → 半决赛 2-1 Spirit → 决赛 3-0 FURIA"
+   },
+   "color": "#f0b429",
+   "gear": {
+    "mouse": "Razer Viper V3 Pro",
+    "keyboard": "Razer Huntsman V3 Pro",
+    "headset": "Logitech G Pro X 2",
+    "monitor": "ZOWIE XL2566K · 360Hz",
+    "pad": "Razer Gigantus V2"
+   },
+   "dpi": 800,
+   "sens": 1.2,
+   "edpi": 960,
+   "rating": 0.74,
+   "adr": 58.8,
+   "kast": 72.5,
+   "kd": 0.6,
+   "kpr": 0.444,
+   "dpr": 0.739,
+   "kills": 63,
+   "deaths": 105,
+   "rounds": 142,
+   "maps": 6,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 5,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 23,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 5,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 30,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 73,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 30,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "m0NESY",
+   "role": "AWP 狙击手",
+   "country": "RU",
+   "badge": "赛事 MVP",
+   "team": {
+    "id": "falcons",
+    "name": "FALCONS",
+    "cn": "猎鹰",
+    "region": "欧洲赛区",
+    "place": "冠军",
+    "color": "#f0b429",
+    "tag": "队史首座 Major · 教练 zonic",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-1 Vitality → 半决赛 2-1 Spirit → 决赛 3-0 FURIA"
+   },
+   "color": "#f0b429",
+   "gear": {
+    "mouse": "Razer Viper V3 Pro",
+    "keyboard": "Logitech G Pro X TKL",
+    "headset": "SteelSeries Arctis Nova Pro",
+    "monitor": "ASUS ROG Swift PG259QN · 360Hz",
+    "pad": "ZOWIE G-SR-SE"
+   },
+   "dpi": 800,
+   "sens": 1.97,
+   "edpi": 1576,
+   "rating": 1.23,
+   "adr": 79.7,
+   "kast": 74.6,
+   "kd": 1.33,
+   "kpr": 0.803,
+   "dpr": 0.606,
+   "kills": 114,
+   "deaths": 86,
+   "rounds": 142,
+   "maps": 6,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 62,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 58,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 71,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 82,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 50,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 72,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "NiKo",
+   "role": "步枪手",
+   "country": "BA",
+   "badge": "决赛 MVP",
+   "team": {
+    "id": "falcons",
+    "name": "FALCONS",
+    "cn": "猎鹰",
+    "region": "欧洲赛区",
+    "place": "冠军",
+    "color": "#f0b429",
+    "tag": "队史首座 Major · 教练 zonic",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-1 Vitality → 半决赛 2-1 Spirit → 决赛 3-0 FURIA"
+   },
+   "color": "#f0b429",
+   "gear": {
+    "mouse": "Logitech G Pro X Superlight 2",
+    "keyboard": "Wooting 60HE",
+    "headset": "Razer BlackShark V2 Pro",
+    "monitor": "ASUS ROG Swift PG259QN · 360Hz",
+    "pad": "ZOWIE G-SR-SE"
+   },
+   "dpi": 800,
+   "sens": 2.28,
+   "edpi": 1824,
+   "rating": 1.34,
+   "adr": 82.6,
+   "kast": 77.5,
+   "kd": 1.32,
+   "kpr": 0.782,
+   "dpr": 0.592,
+   "kills": 111,
+   "deaths": 84,
+   "rounds": 142,
+   "maps": 6,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 75,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 63,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 68,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 49,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 57,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 64,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "kyousuke",
+   "role": "突破手",
+   "country": "RU",
+   "badge": "EVP",
+   "team": {
+    "id": "falcons",
+    "name": "FALCONS",
+    "cn": "猎鹰",
+    "region": "欧洲赛区",
+    "place": "冠军",
+    "color": "#f0b429",
+    "tag": "队史首座 Major · 教练 zonic",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-1 Vitality → 半决赛 2-1 Spirit → 决赛 3-0 FURIA"
+   },
+   "color": "#f0b429",
+   "gear": {
+    "mouse": "ZOWIE EC2-CW",
+    "keyboard": "Razer Huntsman V3 Pro",
+    "headset": "SteelSeries Arctis Nova Pro",
+    "monitor": "ASUS ROG Swift PG259QN · 360Hz",
+    "pad": "Artisan Zero XL"
+   },
+   "dpi": 1600,
+   "sens": 1.92,
+   "edpi": 3072,
+   "rating": 1.25,
+   "adr": 86.7,
+   "kast": 76,
+   "kd": 1.15,
+   "kpr": 0.81,
+   "dpr": 0.704,
+   "kills": 115,
+   "deaths": 100,
+   "rounds": 142,
+   "maps": 6,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 65,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 70,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 61,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 43,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 53,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 53,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "TeSeS",
+   "role": "辅助",
+   "country": "DK",
+   "team": {
+    "id": "falcons",
+    "name": "FALCONS",
+    "cn": "猎鹰",
+    "region": "欧洲赛区",
+    "place": "冠军",
+    "color": "#f0b429",
+    "tag": "队史首座 Major · 教练 zonic",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-1 Vitality → 半决赛 2-1 Spirit → 决赛 3-0 FURIA"
+   },
+   "color": "#f0b429",
+   "gear": {
+    "mouse": "ZOWIE EC2-CW",
+    "keyboard": "Wooting 60HE",
+    "headset": "Logitech G Pro X 2",
+    "monitor": "ASUS ROG Swift PG259QN · 360Hz",
+    "pad": "Artisan Zero XL"
+   },
+   "dpi": 1600,
+   "sens": 2.49,
+   "edpi": 3984,
+   "rating": 0.92,
+   "adr": 59.2,
+   "kast": 69.7,
+   "kd": 0.89,
+   "kpr": 0.563,
+   "dpr": 0.634,
+   "kills": 80,
+   "deaths": 90,
+   "rounds": 142,
+   "maps": 6,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 26,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 24,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 22,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 31,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 66,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 34,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "FalleN",
+   "role": "AWP / IGL",
+   "country": "BR",
+   "badge": "科隆 2016 冠军",
+   "team": {
+    "id": "furia",
+    "name": "FURIA",
+    "cn": "黑豹",
+    "region": "美洲赛区（巴西）",
+    "place": "亚军",
+    "color": "#22d3a5",
+    "tag": "队史首进 Major 决赛",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 9z → 半决赛 2-0 Aurora → 决赛 0-3 Falcons"
+   },
+   "color": "#22d3a5",
+   "gear": {
+    "mouse": "Razer Viper V3 Pro",
+    "keyboard": "Wooting 60HE",
+    "headset": "SteelSeries Arctis Nova Pro",
+    "monitor": "MSI MPG 271QRX · 360Hz OLED",
+    "pad": "ZOWIE G-SR-SE"
+   },
+   "dpi": 400,
+   "sens": 2.19,
+   "edpi": 876,
+   "rating": 0.88,
+   "adr": 64.4,
+   "kast": 73.5,
+   "kd": 0.74,
+   "kpr": 0.5,
+   "dpr": 0.676,
+   "kills": 51,
+   "deaths": 69,
+   "rounds": 102,
+   "maps": 5,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 21,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 32,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 8,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 52,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 72,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 41,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "KSCERATO",
+   "role": "自由人",
+   "country": "BR",
+   "team": {
+    "id": "furia",
+    "name": "FURIA",
+    "cn": "黑豹",
+    "region": "美洲赛区（巴西）",
+    "place": "亚军",
+    "color": "#22d3a5",
+    "tag": "队史首进 Major 决赛",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 9z → 半决赛 2-0 Aurora → 决赛 0-3 Falcons"
+   },
+   "color": "#22d3a5",
+   "gear": {
+    "mouse": "VAXEE XE Wireless",
+    "keyboard": "Wooting 60HE",
+    "headset": "Logitech G Pro X 2",
+    "monitor": "MSI MPG 271QRX · 360Hz OLED",
+    "pad": "Logitech G640"
+   },
+   "dpi": 800,
+   "sens": 2.42,
+   "edpi": 1936,
+   "rating": 1.08,
+   "adr": 67.1,
+   "kast": 73.5,
+   "kd": 1.08,
+   "kpr": 0.657,
+   "dpr": 0.608,
+   "kills": 67,
+   "deaths": 62,
+   "rounds": 102,
+   "maps": 5,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 45,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 37,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 42,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 49,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 56,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 64,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "yuurih",
+   "role": "突破手",
+   "country": "BR",
+   "team": {
+    "id": "furia",
+    "name": "FURIA",
+    "cn": "黑豹",
+    "region": "美洲赛区（巴西）",
+    "place": "亚军",
+    "color": "#22d3a5",
+    "tag": "队史首进 Major 决赛",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 9z → 半决赛 2-0 Aurora → 决赛 0-3 Falcons"
+   },
+   "color": "#22d3a5",
+   "gear": {
+    "mouse": "VAXEE XE Wireless",
+    "keyboard": "Logitech G Pro X TKL",
+    "headset": "HyperX Cloud III",
+    "monitor": "ASUS ROG Swift PG259QN · 360Hz",
+    "pad": "VAXEE PA"
+   },
+   "dpi": 800,
+   "sens": 1.53,
+   "edpi": 1224,
+   "rating": 1.14,
+   "adr": 72.5,
+   "kast": 75.5,
+   "kd": 1.2,
+   "kpr": 0.657,
+   "dpr": 0.549,
+   "kills": 67,
+   "deaths": 56,
+   "rounds": 102,
+   "maps": 5,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 52,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 46,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 49,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 40,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 52,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 50,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "molodoy",
+   "role": "AWP 狙击手",
+   "country": "KZ",
+   "team": {
+    "id": "furia",
+    "name": "FURIA",
+    "cn": "黑豹",
+    "region": "美洲赛区（巴西）",
+    "place": "亚军",
+    "color": "#22d3a5",
+    "tag": "队史首进 Major 决赛",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 9z → 半决赛 2-0 Aurora → 决赛 0-3 Falcons"
+   },
+   "color": "#22d3a5",
+   "gear": {
+    "mouse": "Finalmouse ULX",
+    "keyboard": "Logitech G Pro X TKL",
+    "headset": "Logitech G Pro X 2",
+    "monitor": "ZOWIE XL2586X+ · 540Hz",
+    "pad": "Razer Gigantus V2"
+   },
+   "dpi": 800,
+   "sens": 1.69,
+   "edpi": 1352,
+   "rating": 1.25,
+   "adr": 78.7,
+   "kast": 80.4,
+   "kd": 1.39,
+   "kpr": 0.804,
+   "dpr": 0.578,
+   "kills": 82,
+   "deaths": 59,
+   "rounds": 102,
+   "maps": 5,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 65,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 56,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 74,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 82,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 57,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 74,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "YEKINDAR",
+   "role": "突破手",
+   "country": "LV",
+   "team": {
+    "id": "furia",
+    "name": "FURIA",
+    "cn": "黑豹",
+    "region": "美洲赛区（巴西）",
+    "place": "亚军",
+    "color": "#22d3a5",
+    "tag": "队史首进 Major 决赛",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 9z → 半决赛 2-0 Aurora → 决赛 0-3 Falcons"
+   },
+   "color": "#22d3a5",
+   "gear": {
+    "mouse": "VAXEE XE Wireless",
+    "keyboard": "Wooting 60HE",
+    "headset": "SteelSeries Arctis Nova Pro",
+    "monitor": "ASUS ROG Swift PG259QN · 360Hz",
+    "pad": "Artisan Zero XL"
+   },
+   "dpi": 800,
+   "sens": 2.14,
+   "edpi": 1712,
+   "rating": 1.05,
+   "adr": 75.8,
+   "kast": 67.7,
+   "kd": 0.85,
+   "kpr": 0.657,
+   "dpr": 0.775,
+   "kills": 67,
+   "deaths": 79,
+   "rounds": 102,
+   "maps": 5,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 41,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 51,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 29,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 37,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 43,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 39,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "magixx",
+   "role": "IGL 指挥",
+   "country": "RU",
+   "team": {
+    "id": "spirit",
+    "name": "SPIRIT",
+    "cn": "绿龙",
+    "region": "独联体赛区",
+    "place": "四强",
+    "color": "#8b5cf6",
+    "tag": "IEM 科隆 2025 卫冕冠军 · 教练 hally",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 G2（四加时决胜） → 半决赛 1-2 Falcons"
+   },
+   "color": "#8b5cf6",
+   "gear": {
+    "mouse": "Razer Viper V3 Pro",
+    "keyboard": "SteelSeries Apex Pro TKL",
+    "headset": "Logitech G Pro X 2",
+    "monitor": "MSI MPG 271QRX · 360Hz OLED",
+    "pad": "VAXEE PA"
+   },
+   "dpi": 400,
+   "sens": 1.91,
+   "edpi": 764,
+   "rating": 1.05,
+   "adr": 73.1,
+   "kast": 74.7,
+   "kd": 0.98,
+   "kpr": 0.658,
+   "dpr": 0.671,
+   "kills": 52,
+   "deaths": 53,
+   "rounds": 79,
+   "maps": 3,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 41,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 47,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 37,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 39,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 75,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 46,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "donk",
+   "role": "突破手",
+   "country": "RU",
+   "team": {
+    "id": "spirit",
+    "name": "SPIRIT",
+    "cn": "绿龙",
+    "region": "独联体赛区",
+    "place": "四强",
+    "color": "#8b5cf6",
+    "tag": "IEM 科隆 2025 卫冕冠军 · 教练 hally",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 G2（四加时决胜） → 半决赛 1-2 Falcons"
+   },
+   "color": "#8b5cf6",
+   "gear": {
+    "mouse": "ZOWIE EC2-CW",
+    "keyboard": "Wooting 60HE",
+    "headset": "Razer BlackShark V2 Pro",
+    "monitor": "ZOWIE XL2566K · 360Hz",
+    "pad": "VAXEE PA"
+   },
+   "dpi": 800,
+   "sens": 2.47,
+   "edpi": 1976,
+   "rating": 0.97,
+   "adr": 71.8,
+   "kast": 69.6,
+   "kd": 0.9,
+   "kpr": 0.696,
+   "dpr": 0.772,
+   "kills": 55,
+   "deaths": 61,
+   "rounds": 79,
+   "maps": 3,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 32,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 45,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 36,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 35,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 46,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 37,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "sh1ro",
+   "role": "AWP 狙击手",
+   "country": "RU",
+   "team": {
+    "id": "spirit",
+    "name": "SPIRIT",
+    "cn": "绿龙",
+    "region": "独联体赛区",
+    "place": "四强",
+    "color": "#8b5cf6",
+    "tag": "IEM 科隆 2025 卫冕冠军 · 教练 hally",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 G2（四加时决胜） → 半决赛 1-2 Falcons"
+   },
+   "color": "#8b5cf6",
+   "gear": {
+    "mouse": "Razer Viper V3 Pro",
+    "keyboard": "SteelSeries Apex Pro TKL",
+    "headset": "SteelSeries Arctis Nova Pro",
+    "monitor": "ASUS ROG Swift PG259QN · 360Hz",
+    "pad": "VAXEE PA"
+   },
+   "dpi": 1600,
+   "sens": 2.57,
+   "edpi": 4112,
+   "rating": 1.24,
+   "adr": 86.8,
+   "kast": 75.9,
+   "kd": 1.41,
+   "kpr": 0.873,
+   "dpr": 0.62,
+   "kills": 69,
+   "deaths": 49,
+   "rounds": 79,
+   "maps": 3,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 64,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 70,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 82,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 82,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 52,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 74,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "zont1x",
+   "role": "步枪手",
+   "country": "UA",
+   "team": {
+    "id": "spirit",
+    "name": "SPIRIT",
+    "cn": "绿龙",
+    "region": "独联体赛区",
+    "place": "四强",
+    "color": "#8b5cf6",
+    "tag": "IEM 科隆 2025 卫冕冠军 · 教练 hally",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 G2（四加时决胜） → 半决赛 1-2 Falcons"
+   },
+   "color": "#8b5cf6",
+   "gear": {
+    "mouse": "VAXEE XE Wireless",
+    "keyboard": "Wooting 60HE",
+    "headset": "SteelSeries Arctis Nova Pro",
+    "monitor": "ZOWIE XL2566K · 360Hz",
+    "pad": "Razer Gigantus V2"
+   },
+   "dpi": 400,
+   "sens": 1.8,
+   "edpi": 720,
+   "rating": 0.76,
+   "adr": 56.2,
+   "kast": 69.6,
+   "kd": 0.69,
+   "kpr": 0.468,
+   "dpr": 0.684,
+   "kills": 37,
+   "deaths": 54,
+   "rounds": 79,
+   "maps": 3,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 7,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 19,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 5,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 32,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 48,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 31,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "tN1R",
+   "role": "步枪手",
+   "country": "BY",
+   "team": {
+    "id": "spirit",
+    "name": "SPIRIT",
+    "cn": "绿龙",
+    "region": "独联体赛区",
+    "place": "四强",
+    "color": "#8b5cf6",
+    "tag": "IEM 科隆 2025 卫冕冠军 · 教练 hally",
+    "seed": "Stage 3 · 3-0",
+    "path": "八强 2-1 G2（四加时决胜） → 半决赛 1-2 Falcons"
+   },
+   "color": "#8b5cf6",
+   "gear": {
+    "mouse": "Finalmouse ULX",
+    "keyboard": "Wooting 60HE",
+    "headset": "HyperX Cloud III",
+    "monitor": "MSI MPG 271QRX · 360Hz OLED",
+    "pad": "ZOWIE G-SR-SE"
+   },
+   "dpi": 800,
+   "sens": 2.35,
+   "edpi": 1880,
+   "rating": 1.16,
+   "adr": 77.7,
+   "kast": 74.7,
+   "kd": 1.02,
+   "kpr": 0.722,
+   "dpr": 0.709,
+   "kills": 57,
+   "deaths": 56,
+   "rounds": 79,
+   "maps": 3,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 54,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 55,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 45,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 44,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 54,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 51,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "MAJ3R",
+   "role": "IGL 指挥",
+   "country": "TR",
+   "team": {
+    "id": "aurora",
+    "name": "AURORA",
+    "cn": "奥若拉",
+    "region": "欧洲赛区 · 全土耳其阵容",
+    "place": "四强",
+    "color": "#ff4d6d",
+    "tag": "队史首次 Major 淘汰赛",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-0 BetBoom → 半决赛 0-2 FURIA"
+   },
+   "color": "#ff4d6d",
+   "gear": {
+    "mouse": "Razer Viper V3 Pro",
+    "keyboard": "Wooting 60HE",
+    "headset": "SteelSeries Arctis Nova Pro",
+    "monitor": "MSI MPG 271QRX · 360Hz OLED",
+    "pad": "Razer Gigantus V2"
+   },
+   "dpi": 800,
+   "sens": 2.15,
+   "edpi": 1720,
+   "rating": 0.83,
+   "adr": 56.9,
+   "kast": 69.2,
+   "kd": 0.8,
+   "kpr": 0.513,
+   "dpr": 0.641,
+   "kills": 20,
+   "deaths": 25,
+   "rounds": 39,
+   "maps": 2,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 15,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 20,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 12,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 32,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 69,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 34,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "woxic",
+   "role": "AWP 狙击手",
+   "country": "TR",
+   "team": {
+    "id": "aurora",
+    "name": "AURORA",
+    "cn": "奥若拉",
+    "region": "欧洲赛区 · 全土耳其阵容",
+    "place": "四强",
+    "color": "#ff4d6d",
+    "tag": "队史首次 Major 淘汰赛",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-0 BetBoom → 半决赛 0-2 FURIA"
+   },
+   "color": "#ff4d6d",
+   "gear": {
+    "mouse": "Finalmouse ULX",
+    "keyboard": "Razer Huntsman V3 Pro",
+    "headset": "SteelSeries Arctis Nova Pro",
+    "monitor": "MSI MPG 271QRX · 360Hz OLED",
+    "pad": "VAXEE PA"
+   },
+   "dpi": 400,
+   "sens": 1.54,
+   "edpi": 616,
+   "rating": 0.82,
+   "adr": 62.4,
+   "kast": 59,
+   "kd": 0.81,
+   "kpr": 0.538,
+   "dpr": 0.667,
+   "kills": 21,
+   "deaths": 26,
+   "rounds": 39,
+   "maps": 2,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 14,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 29,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 15,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 70,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 32,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 46,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "XANTARES",
+   "role": "突破手",
+   "country": "TR",
+   "team": {
+    "id": "aurora",
+    "name": "AURORA",
+    "cn": "奥若拉",
+    "region": "欧洲赛区 · 全土耳其阵容",
+    "place": "四强",
+    "color": "#ff4d6d",
+    "tag": "队史首次 Major 淘汰赛",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-0 BetBoom → 半决赛 0-2 FURIA"
+   },
+   "color": "#ff4d6d",
+   "gear": {
+    "mouse": "Pulsar X2V2",
+    "keyboard": "Hyperion Alloy Origins 65",
+    "headset": "Logitech G Pro X 2",
+    "monitor": "ASUS ROG Swift PG259QN · 360Hz",
+    "pad": "ZOWIE G-SR-SE"
+   },
+   "dpi": 800,
+   "sens": 1.84,
+   "edpi": 1472,
+   "rating": 0.72,
+   "adr": 68.7,
+   "kast": 71.8,
+   "kd": 0.63,
+   "kpr": 0.487,
+   "dpr": 0.769,
+   "kills": 19,
+   "deaths": 30,
+   "rounds": 39,
+   "maps": 2,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 5,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 40,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 6,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 28,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 48,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 26,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "Wicadia",
+   "role": "步枪手",
+   "country": "TR",
+   "team": {
+    "id": "aurora",
+    "name": "AURORA",
+    "cn": "奥若拉",
+    "region": "欧洲赛区 · 全土耳其阵容",
+    "place": "四强",
+    "color": "#ff4d6d",
+    "tag": "队史首次 Major 淘汰赛",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-0 BetBoom → 半决赛 0-2 FURIA"
+   },
+   "color": "#ff4d6d",
+   "gear": {
+    "mouse": "Logitech G Pro X Superlight 2",
+    "keyboard": "Hyperion Alloy Origins 65",
+    "headset": "Razer BlackShark V2 Pro",
+    "monitor": "ZOWIE XL2586X+ · 540Hz",
+    "pad": "Artisan Zero XL"
+   },
+   "dpi": 400,
+   "sens": 1.98,
+   "edpi": 792,
+   "rating": 0.92,
+   "adr": 73.2,
+   "kast": 74.4,
+   "kd": 0.93,
+   "kpr": 0.667,
+   "dpr": 0.718,
+   "kills": 26,
+   "deaths": 28,
+   "rounds": 39,
+   "maps": 2,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 26,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 47,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 35,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 37,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 53,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 41,
+     "key": "clutch"
+    }
+   ]
+  },
+  {
+   "nick": "soulfly",
+   "role": "辅助",
+   "country": "TR",
+   "team": {
+    "id": "aurora",
+    "name": "AURORA",
+    "cn": "奥若拉",
+    "region": "欧洲赛区 · 全土耳其阵容",
+    "place": "四强",
+    "color": "#ff4d6d",
+    "tag": "队史首次 Major 淘汰赛",
+    "seed": "Stage 3 · 3-1",
+    "path": "八强 2-0 BetBoom → 半决赛 0-2 FURIA"
+   },
+   "color": "#ff4d6d",
+   "gear": {
+    "mouse": "Finalmouse ULX",
+    "keyboard": "Logitech G Pro X TKL",
+    "headset": "Logitech G Pro X 2",
+    "monitor": "ZOWIE XL2586X+ · 540Hz",
+    "pad": "Artisan Zero XL"
+   },
+   "dpi": 800,
+   "sens": 1.82,
+   "edpi": 1456,
+   "rating": 0.73,
+   "adr": 59.1,
+   "kast": 64.1,
+   "kd": 0.69,
+   "kpr": 0.564,
+   "dpr": 0.821,
+   "kills": 22,
+   "deaths": 32,
+   "rounds": 39,
+   "maps": 2,
+   "radar": [
+    {
+     "k": "战局影响力",
+     "v": 5,
+     "key": "impact"
+    },
+    {
+     "k": "场伤",
+     "v": 24,
+     "key": "damage"
+    },
+    {
+     "k": "突破",
+     "v": 14,
+     "key": "entry"
+    },
+    {
+     "k": "狙击",
+     "v": 25,
+     "key": "sniper"
+    },
+    {
+     "k": "道具",
+     "v": 60,
+     "key": "utility"
+    },
+    {
+     "k": "残局",
+     "v": 25,
+     "key": "clutch"
+    }
+   ]
+  }
+ ]
+}

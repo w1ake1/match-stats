@@ -1,0 +1,21 @@
+{
+  "name": "cs-major-2026-vue",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "IEM 科隆 Major 2026 · CS 赛事查询系统（Vue 3 + Vite）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify": "node verify-data.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.43",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.9",
+    "vite": "^8.3.0"
+  }
+}
